@@ -1,0 +1,184 @@
+# Language zh-CN translations for nautilus-annotations package.
+# Copyright (C) 2026 madmurphy333@gmail.com
+# This file is distributed under the same license as the nautilus-annotations package.
+# adinlead <adinlead@sina.cn>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nautilus-annotations 2.0.1\n"
+"Report-Msgid-Bugs-To: madmurphy333@gmail.com\n"
+"POT-Creation-Date: 2026-06-26 13:08+0800\n"
+"PO-Revision-Date: 2026-06-26 13:10+0800\n"
+"Last-Translator: adinlead <adinlead@sina.cn>\n"
+"Language-Team: Language zh-CN\n"
+"Language: zh-CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/nautilus-annotations.c:280
+msgid "Could not erase file's annotations"
+msgstr "无法清除文件注释"
+
+#: src/nautilus-annotations.c:281 src/nautilus-annotations.c:385
+#: src/nautilus-annotations.c:427 src/nautilus-annotations.c:445
+#: src/nautilus-annotations.c:1089 src/emblem-picker/gnui-emblem-picker.c:1405
+msgid "unknown location"
+msgstr "未知位置"
+
+#: src/nautilus-annotations.c:384
+msgid "Could not save file's annotations"
+msgstr "无法保存文件注释"
+
+#: src/nautilus-annotations.c:426
+msgid "Could not save file's emblems"
+msgstr "无法保存文件徽章"
+
+#: src/nautilus-annotations.c:428
+msgid "Unknown error"
+msgstr "未知错误"
+
+#: src/nautilus-annotations.c:444
+msgid "Could not refresh Nautilus emblems"
+msgstr "无法刷新 Nautilus 徽章"
+
+#: src/nautilus-annotations.c:549
+msgid "Are you sure you want to discard the current changes?"
+msgstr "您确定要放弃当前更改吗？"
+
+#: src/nautilus-annotations.c:550
+msgid "This action cannot be undone."
+msgstr "此操作无法撤销。"
+
+#: src/nautilus-annotations.c:551 src/nautilus-annotations.c:853
+msgid "_Discard changes"
+msgstr "放弃更改"
+
+#: src/nautilus-annotations.c:751
+msgid "Shared annotations"
+msgstr "共享注释"
+
+#: src/nautilus-annotations.c:752
+msgid "(multiple objects)"
+msgstr "（多个对象）"
+
+#: src/nautilus-annotations.c:762 src/nautilus-annotations.c:1545
+msgid "Annotations"
+msgstr "注释"
+
+#: src/nautilus-annotations.c:795
+msgid "Unknown path"
+msgstr "未知路径"
+
+#: src/nautilus-annotations.c:1054
+msgid "No files were selected to be annotated"
+msgstr "未选择要添加注释的文件"
+
+#: src/nautilus-annotations.c:1088
+msgid "Could not access file's annotations"
+msgstr "无法访问文件注释"
+
+#: src/nautilus-annotations.c:1127
+msgid "At least two annotations in the file selection differ"
+msgstr "所选文件中的注释至少存在两处不同"
+
+#: src/nautilus-annotations.c:1128
+msgid "This will set up a blank new annotation."
+msgstr "这将创建一个空白的新注释。"
+
+#: src/nautilus-annotations.c:1179
+msgid "No files were selected to be unannotated"
+msgstr "未选择要移除注释的文件"
+
+#: src/nautilus-annotations.c:1186
+msgid "Do you really want to erase the annotations attached?"
+msgstr "您确实要清除所附加的注释吗？"
+
+#: src/nautilus-annotations.c:1187
+msgid "The annotations will be lost forever."
+msgstr "注释将被永久删除。"
+
+#: src/nautilus-annotations.c:1188 src/nautilus-annotations.c:1349
+msgid "E_rase"
+msgstr "清除"
+
+#: src/nautilus-annotations.c:1294
+msgid "Directory's _annotations"
+msgstr "目录的注释"
+
+#: src/nautilus-annotations.c:1301
+msgid "File's _annotations"
+msgstr "文件的注释"
+
+#: src/nautilus-annotations.c:1306
+msgid "Objects' _annotations"
+msgstr "对象的注释"
+
+#: src/nautilus-annotations.c:1310
+msgid "Choose an action for the object's annotations"
+msgstr "选择对象注释的操作"
+
+#: src/nautilus-annotations.c:1325
+msgid "_Edit and extend"
+msgstr "编辑并扩展"
+
+#: src/nautilus-annotations.c:1327
+msgid "_Edit"
+msgstr "编辑"
+
+#: src/nautilus-annotations.c:1331
+msgid "Edit and extend the annotations attached to the selected objects"
+msgstr "编辑并扩展附加到所选对象的注释"
+
+#: src/nautilus-annotations.c:1337
+msgid "Edit the annotations attached to the selected object"
+msgstr "编辑附加到所选对象的注释"
+
+#: src/nautilus-annotations.c:1352
+msgid "Remove the annotations attached to the selected object"
+msgstr "移除附加到所选对象的注释"
+
+#: src/nautilus-annotations.c:1384
+msgid "_Annotate directory"
+msgstr "注释"
+
+#: src/nautilus-annotations.c:1391
+msgid "_Annotate file"
+msgstr "注释"
+
+#: src/nautilus-annotations.c:1396
+msgid "_Annotate objects"
+msgstr "注释"
+
+#: src/nautilus-annotations.c:1400
+msgid "Attach an annotation to the selected object"
+msgstr "为所选对象附加注释"
+
+#: src/nautilus-annotations.c:1546
+msgid "Annotations attached to the object"
+msgstr "附加到对象的注释"
+
+#: src/emblem-picker/gnui-emblem-picker.c:1404
+msgid "Could not read file's emblems"
+msgstr "无法读取文件徽章"
+
+#. TRANSLATORS: Please keep this text below 21 characters
+#: src/emblem-picker/gnui-emblem-picker.c:2522
+#: src/emblem-picker/gnui-emblem-picker.c:2541
+msgid "Unsupported emblems"
+msgstr "不支持的徽章"
+
+#. TRANSLATORS: Please keep this text below 30 characters
+#: src/emblem-picker/gnui-emblem-picker.c:2524
+#: src/emblem-picker/gnui-emblem-picker.c:2543
+msgid "We coudn't render those :-("
+msgstr "无法渲染这些 Orz "
+
+#: src/emblem-picker/gnui-emblem-picker.c:2663
+#, c-format
+msgid ""
+"gnui_emblem_picker_save() - No files were passed to GnuiEmblemPicker widget "
+"with address %p."
+msgstr ""
+"gnui_emblem_picker_save() - 未向地址为 %p 的 GnuiEmblemPicker 组件传递任何文件。"
